@@ -8,10 +8,14 @@
 # ✳️ 00 MicroBundleDomain_Benchmarks
 
 [![Sith Policy](assets/sith-policy.svg)](https://github.com/TrentBest/MicroBundleDomain_Benchmarks/actions/workflows/sith-policy.yml)
+
+**[Enter the Instrumentation Bay](https://trentbest.github.io/MicroBundleDomain_Benchmarks/)** — an interactive, diegetic view of the archived benchmark matrix.
+
 Benchmarks for the domain-side MicroBundle descriptor contract.
 
 The benchmark suite measures the cost of constructing `MicroBundleDescriptor` instances as dependency and provider composition grows.
 
+The Pages experience is an instrumentation console, not a live benchmark runner. Its charts are grounded in the initial recorded baseline; new measurements must come from executing the benchmark suite.
 
 This README follows the Workshop's shared [Documentation Standard](https://github.com/TrentBest/TheSingularityWorkshop.FSM_COS/blob/master/DOCUMENTATION_STANDARD.md), while keeping this repository's own purpose and implementation authoritative.
 
