@@ -12,7 +12,7 @@
   ],
   "branch_count": 3,
   "status": "NON-COMPLIANT",
-  "evaluated_at": "2026-12-05T13:27:35Z",
-  "workflow_run": "https://github.com/TrentBest/MicroBundleDomain_Benchmarks/actions/runs/47525095213",
-  "triggering_commit": "fa6f6a1663f3f60b3b60fcf08de4947d486407bb"
+  "evaluated_at": "2026-12-06T13:38:09Z",
+  "workflow_run": "https://github.com/TrentBest/MicroBundleDomain_Benchmarks/actions/runs/47656114308",
+  "triggering_commit": "40c09a148b6b989bfafd4739cd50eb1c529ef4d6"
 }
